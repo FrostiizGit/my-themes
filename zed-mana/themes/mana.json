@@ -1,0 +1,109 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Mana",
+  "author": "Frostiiz",
+  "themes": [
+    {
+      "name": "Mana DarkX",
+      "appearance": "dark",
+      "style": {
+        "syntax": {
+          "comment": {
+            "color": "#6C7986"
+          },
+          "comment.doc": {
+            "color": "#6C7986"
+          },
+          "string": {
+            "color": "#FC6A5D"
+          },
+          "keyword": {
+            "color": "#FC5FA3"
+          },
+          "number": {
+            "color": "#D0BF69"
+          },
+          "function": {
+            "color": "#67B7A4"
+          },
+          "type": {
+            "color": "#5DD8FF"
+          },
+          "variant": {
+            "color": "#A167E6"
+          },
+          "property": {
+            "color": "#67B7A4"
+          },
+          "attribute": {
+            "color": "#BF8555"
+          },
+          "preprocessor": {
+            "color": "#FD8F3F"
+          }
+        },
+        "ui": {
+          "background": "#1F1F24",
+          "editor.background": "#1F1F24",
+          "editor.foreground": "#FFFFFFD9",
+          "editor.line_number": "#4A4C50",
+          "editor.active_line_background": "#23252B",
+          "selection.background": "#515B70"
+        },
+        "players": []
+      }
+    },
+    {
+      "name": "Mana PurpleX",
+      "appearance": "dark",
+      "style": {
+        "syntax": {
+          "comment": {
+            "color": "#6C7986"
+          },
+          "comment.doc": {
+            "color": "#6C7986"
+          },
+          "string": {
+            "color": "#D0A8FFFF"
+          },
+          "keyword": {
+            "color": "#FC5FA3"
+          },
+          "number": {
+            "color": "#D0BF69"
+          },
+          "function": {
+            "color": "#67B7A4"
+          },
+          "type": {
+            "color": "#5DD8FF"
+          },
+          "variant": {
+            "color": "#A167E6"
+          },
+          "property": {
+            "color": "#67B7A4"
+          },
+          "attribute": {
+            "color": "#BF8555"
+          },
+          "preprocessor": {
+            "color": "#FD8F3F"
+          }
+        },
+        "ui": {
+          "background": "#1F1F24",
+          "editor.background": "#1F1F24",
+          "editor.foreground": "#FFFFFFD9",
+          "editor.line_number": "#4A4C50",
+          "editor.active_line_background": "#23252B",
+          "selection.background": "#515B70"
+        },
+        "players": []
+      }
+    }
+  ],
+  "isUserGenerated": true,
+  "description": "Theme based on Xcode dark with a purple accent variant"
+}

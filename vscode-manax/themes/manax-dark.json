@@ -1,0 +1,80 @@
+{
+  "name": "Xcode Dark Port",
+  "type": "dark",
+  "semanticHighlighting": false,
+  "colors": {
+    "editor.background": "#111110",
+    "editor.foreground": "#FFFFFFD9",
+    "editorLineNumber.foreground": "#4A4C50",
+    "editor.selectionBackground": "#515B70",
+    "editorCursor.foreground": "#0A60FF",
+    "editor.lineHighlightBackground": "#23252B",
+    "sideBar.border": "#101012",
+    "activityBar.border": "#101012",
+    "sideBar.background": "#191918",
+    "sideBarSectionHeader.background": "#191918",
+    "statusBar.background": "#191918",
+    "activityBar.background": "#191918",
+    "titleBar.activeBackground": "#191918",
+    "tab.activeBackground": "#111110",
+    "tab.inactiveBackground": "#191918"
+  },
+  "tokenColors": [
+    {
+      "name": "Force Variables to White (Zed Style)",
+      "scope": [
+        "variable",
+        "variable.other",
+        "variable.parameter",
+        "variable.language",
+        "variable.other.readwrite",
+        "variable.other.object",
+        "variable.other.property"
+      ],
+      "settings": { "foreground": "#FFFFFFD9" }
+    },
+    {
+      "name": "Keywords & Const",
+      "scope": [
+        "keyword",
+        "storage.type",
+        "storage.modifier",
+        "keyword.control",
+        "keyword.other.unit"
+      ],
+      "settings": {
+        "foreground": "#FC5FA3",
+        "fontStyle": "bold"
+      }
+    },
+    { "scope": "comment", "settings": { "foreground": "#6C7986" } },
+    { "scope": "constant.numeric", "settings": { "foreground": "#D0BF69" } },
+    { "scope": "string", "settings": { "foreground": "#FC6A5D" } },
+    {
+      "scope": "entity.name.function",
+      "settings": { "foreground": "#67B7A4" }
+    },
+    { "scope": "entity.name.type", "settings": { "foreground": "#5DD8FF" } },
+    { "scope": "meta.preprocessor", "settings": { "foreground": "#FD8F3F" } },
+    {
+      "name": "JSON Property Names (The 'Zed' Fix)",
+      "scope": [
+        "support.type.property-name.json",
+        "entity.name.tag.yaml",
+        "entity.name.section.markdown",
+        "punctuation.definition.heading.markdown"
+      ],
+      "settings": {
+        "foreground": "#67B7A4",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "JSON String Values (Actual Data)",
+      "scope": "string.quoted.double.json",
+      "settings": {
+        "foreground": "#FC6A5D"
+      }
+    }
+  ]
+}

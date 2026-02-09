@@ -1,0 +1,7 @@
+id = "mana"
+name = "Mana"
+version = "0.0.1"
+schema_version = 1
+authors = ["Frostiiz"]
+description = "Theme based on Xcode dark with a purple accent variant"
+repository = "https://github.com/your-name/my-zed-extension"

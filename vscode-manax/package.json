@@ -1,0 +1,27 @@
+{
+  "name": "vscode-manax",
+  "displayName": "Mana X",
+  "description": "A port of the Xcode Dark theme for VSCode.",
+  "version": "0.1.0",
+  "publisher": "custom",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Mana X Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/manax-dark.json"
+      },
+      {
+        "label": "Mana X Purple",
+        "uiTheme": "vs-dark",
+        "path": "./themes/manax-purple.json"
+      }
+    ]
+  }
+}
